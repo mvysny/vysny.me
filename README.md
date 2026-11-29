@@ -18,7 +18,8 @@ page will show a selection of these, not all of them.
 
 ### Who
 
-- **Martin Vysny**, software developer at **[Vaadin](https://vaadin.com)**, in **Helsinki**.
+- **Martin Vysny**, Senior Software Engineer at **[Vaadin](https://vaadin.com)** since
+  September 2016, in **Helsinki**.
 - Motto: **"First Principles Thinking"** (the blog says "Principles", the GitHub bio
   "Principle").
 - Writes about simplicity, no magic and component-oriented programming. He's against MVC/MVP/MVVM,
@@ -39,9 +40,12 @@ page will show a selection of these, not all of them.
 | GitHub, 128 public repos, member since 2010 | <https://github.com/mvysny> |
 | GitLab | <https://gitlab.com/mvysny> |
 | Codeberg | <https://codeberg.org/mvysny> |
-| X | [@MartinVysny](https://x.com/MartinVysny) |
-| Avatar | <https://avatars.githubusercontent.com/u/254091> |
+| X, active | [@MartinVysny](https://x.com/MartinVysny) |
+| Avatar, the page's photo | <https://avatars.githubusercontent.com/u/254091> |
 | GitHub orgs | `vaadin`, `parttio` (Team Parttio), `vaadin-component-factory` |
+
+No email on the page for now. No LinkedIn, Mastodon or Bluesky worth linking, and no talks or
+articles outside the blog.
 
 ### Vaadin
 
@@ -160,12 +164,3 @@ Both apps have their own sites and paying users.
 - [easycraft](https://github.com/mvysny/easycraft): a block-building browser game for young kids
   (three.js, no install, no monsters)
 - [threejs-3dmaze](https://github.com/mvysny/threejs-3dmaze): first-person 3D dungeon crawler
-
-### Open questions for the owner
-
-- Role and title at Vaadin, and since when? Anything about life before Vaadin?
-- A contact on the page: an email (which one?), or only GitHub/X?
-- Is X/Twitter still active? LinkedIn, Mastodon, Bluesky?
-- A photo: the GitHub avatar, or a different one?
-- Talks, conference appearances, articles outside the blog (vaadin.com blog)?
-- Is there anything from the above to leave off?
