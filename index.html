@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martin Vysny</title>
+<meta name="description" content="Martin Vysny: a registry of the software and the writing: Vaadin, local AI, terminal UIs, Android apps, Linux.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <img class="avatar" src="https://avatars.githubusercontent.com/u/254091?s=192" alt="" width="96" height="96">
+  <div>
+    <h1>Martin Vysny</h1>
+    <p class="motto">first principles thinking</p>
+    <p class="intro">I'm a software developer at Vaadin, in Helsinki. This page is a registry of what
+      I've built and written: open an area to see everything in it.</p>
+    <nav class="links" aria-label="Elsewhere">
+      <a href="https://mvysny.github.io/">blog</a>
+      <a href="https://github.com/mvysny">github</a>
+      <a href="https://gitlab.com/mvysny">gitlab</a>
+      <a href="https://codeberg.org/mvysny">codeberg</a>
+      <a href="https://twitter.com/MartinVysny">x</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="cwd"><span>~/work</span><button type="button" id="toggle-all" hidden>expand all</button></div>
+
+<!-- ============================================================ Vaadin -->
+<details class="area" id="vaadin">
+  <summary><span class="area-name">vaadin/</span><span class="gist">web apps in Java and Kotlin, with no magic</span></summary>
+  <ul class="tree">
+    <li class="group"><details open>
+      <summary>libraries/</summary>
+      <ul class="tree">
+        <li><a href="https://github.com/mvysny/vaadin-on-kotlin">Vaadin-on-Kotlin</a> <span class="what">full-stack, statically-typed web apps on the JVM, at their simplest; site at <a href="https://vaadinonkotlin.eu/">vaadinonkotlin.eu</a></span> <span class="meta">Kotlin · 2016</span></li>
+        <li><a href="https://github.com/mvysny/karibu-dsl">Karibu-DSL</a> <span class="what">Kotlin extensions and a DSL for building Vaadin UIs</span> <span class="meta">Kotlin · 2017</span></li>
+        <li><a href="https://github.com/mvysny/vaadin-boot">Vaadin Boot</a> <span class="what">boots a Vaadin app in embedded Jetty from <code>main()</code>; no Spring</span> <span class="meta">Java · 2022</span></li>
+        <li><a href="https://github.com/mvysny/karibu-tools">Karibu-Tools</a> <span class="what">the missing Vaadin utilities</span> <span class="meta">Kotlin · 2021</span></li>
+        <li><a href="https://github.com/mvysny/vaadin-simple-security">vaadin-simple-security</a> <span class="what">a very simple security framework for Vaadin, with an <a href="https://github.com/mvysny/vaadin-simple-security-example">example app</a></span> <span class="meta">Java · 2023</span></li>
+        <li><a href="https://github.com/mvysny/vaadin-blocking-dialogs">vaadin-blocking-dialogs</a> <span class="what">dialogs whose code waits for the user's answer, via virtual threads</span> <span class="meta">Java · 2026</span></li>
+        <li><a href="https://github.com/mvysny/flow-graphics">flow-graphics</a> <span class="what">cross-browser vector graphics for Vaadin Flow</span> <span class="meta">Java · 2024</span></li>
+        <li><a href="https://github.com/mvysny/karibu-migration">karibu-migration</a> <span class="what">aids migration from Vaadin 8 to Vaadin 14+</span> <span class="meta">Kotlin · 2021</span></li>
+        <li><a href="https://github.com/mvysny/failover-vaadin">failover-vaadin</a> <span class="what">browser-side fail-over to a spare server when the primary goes away</span> <span class="meta">Java · 2017</span></li>
+        <li><a href="https://github.com/mvysny/country-flag">country-flag</a> <span class="what">an add-on showing SVG country flags</span> <span class="meta">CSS · 2017</span></li>
+        <li><a href="https://github.com/mvysny/ck_editor_vaadin">ck_editor_vaadin</a> <span class="what">a Vaadin wrapper for CKEditor</span> <span class="meta">HTML · 2018</span></li>
+        <li><a href="https://github.com/mvysny/vaadin-groovy-builder">vaadin-groovy-builder</a> <span class="what">Vaadin UIs in Groovy with a DSL, with an <a href="https://github.com/mvysny/vaadin-groovy-builder-example">example</a></span> <span class="meta">Groovy · 2020 · archived</span></li>
+        <li><a href="https://github.com/mvysny/vaadin-jandex">vaadin-jandex</a> <span class="what">a Jandex index of Vaadin, so that it runs on Quarkus</span> <span class="meta">Kotlin · 2021 · archived</span></li>
+      </ul>
+    </details></li>
+    <li class="group"><details open>
+      <summary>testing/</summary>
+      <ul class="tree">
+        <li><a href="https://github.com/mvysny/karibu-testing">Karibu-Testing</a> <span class="what">browserless, containerless unit testing of Vaadin UIs</span> <span class="meta">Kotlin · 2018</span></li>
+        <li><a href="https://github.com/mvysny/unified-test-mcp">unified-test-mcp</a> <span class="what">an MCP server that lets an AI agent test a running Vaadin app in terms of components, not DOM nodes</span> <span class="meta">Java · 2026</span></li>
+        <li><a href="https://github.com/mvysny/fake-servlet">fake-servlet</a> <span class="what">a fake implementation of both <code>javax.servlet</code> and <code>jakarta.servlet</code></span> <span class="meta">Kotlin · 2024</span></li>
+        <li><a href="https://github.com/mvysny/playwright-perftest-vaadin">playwright-perftest-vaadin</a> <span class="what">performance-testing Vaadin apps with Playwright</span> <span class="meta">Java · 2024</span></li>
+        <li><a href="https://github.com/mvysny/uidl-analyzer">uidl-analyzer</a> <span class="what">analyzes the Vaadin UIDL protocol</span> <span class="meta">Ruby · 2026</span></li>
+        <li><a href="https://github.com/mvysny/karibu-testing-spring">karibu-testing-spring</a> <span class="what">Karibu-Testing in a Spring Boot project</span> <span class="meta">Java · 2018</span></li>
+        <li><a href="https://github.com/mvysny/testbench-simplest-demo-14">testbench-simplest-demo-14</a> <span class="what">the simplest TestBench demo for Vaadin 14, next to Karibu-Testing</span> <span class="meta">Java · 2021</span></li>
+      </ul>
+    </details></li>
+    <li class="group"><details open>
+      <summary>data-access/</summary>
+      <ul class="tree">
+        <li><a href="https://gitlab.com/mvysny/jdbi-orm">jdbi-orm</a> <span class="what">a pure-Java CRUD add-on for JDBI, with a <a href="https://gitlab.com/mvysny/jdbi-orm-playground">playground</a></span> <span class="meta">Java · 2019</span></li>
+        <li><a href="https://gitlab.com/mvysny/jdbi-orm-vaadin">jdbi-orm-vaadin</a> <span class="what">lazy DataProviders and Grid filters for jdbi-orm</span> <span class="meta">Java · 2023</span></li>
+        <li><a href="https://github.com/mvysny/ktorm-vaadin">ktorm-vaadin</a> <span class="what">Ktorm in Vaadin, easily</span> <span class="meta">Kotlin · 2025</span></li>
+        <li><a href="https://github.com/mvysny/vok-orm">vok-orm</a> <span class="what">mapping SQL rows to POJOs in its simplest form, with a <a href="https://gitlab.com/mvysny/vok-orm-playground">playground</a></span> <span class="meta">Kotlin · 2018 · archived</span></li>
+        <li><a href="https://gitlab.com/mvysny/vok-dataloader">vok-dataloader</a> <span class="what">an API for paged, filtered and sorted loading from various backends</span> <span class="meta">Kotlin · 2018</span></li>
+        <li><span class="name">Grid DataProvider demos</span> <span class="what">with a filter bar:
+          <a href="https://github.com/mvysny/vaadin8-sqldataprovider-example">SQL</a>,
+          <a href="https://github.com/mvysny/vaadin8-jpadataprovider-example">JPA</a> and
+          <a href="https://github.com/mvysny/vaadin8-restdataprovider-example">REST</a> on Vaadin 8;
+          <a href="https://github.com/mvysny/vaadin10-sqldataprovider-example">SQL</a> on Vaadin 10</span> <span class="meta">2018</span></li>
+      </ul>
+    </details></li>
+    <li class="group"><details open>
+      <summary>examples/</summary>
+      <ul class="tree">
+        <li><a href="https://github.com/mvysny/karibu-helloworld-application">karibu-helloworld-application</a> <span class="what">a Karibu-DSL hello world; also for <a href="https://github.com/mvysny/karibu-helloworld-application-maven">Maven</a>, and for Vaadin 8 with <a href="https://github.com/mvysny/karibu8-helloworld-application">Gradle</a> or <a href="https://github.com/mvysny/karibu8-helloworld-application-maven">Maven</a></span> <span class="meta">Kotlin · 2017</span></li>
+        <li><a href="https://github.com/mvysny/vok-helloworld-app">vok-helloworld-app</a> <span class="what">a Vaadin-on-Kotlin hello world to start your own app from; also for <a href="https://github.com/mvysny/vok-helloworld-app-v8">Vaadin 8</a></span> <span class="meta">Kotlin · 2018</span></li>
+        <li><a href="https://github.com/mvysny/vaadin-boot-example-gradle">vaadin-boot-example-gradle</a> <span class="what">Vaadin in embedded Jetty, built by Gradle; also with <a href="https://github.com/mvysny/vaadin-boot-example-maven">Maven</a>, and on <a href="https://github.com/mvysny/vaadin-boot-example-maven-tomcat">embedded Tomcat</a></span> <span class="meta">Java · 2022</span></li>
+        <li><a href="https://github.com/mvysny/vaadin14-boot-example-gradle">vaadin14-boot-example-gradle</a> <span class="what">the same for Vaadin 14; also with <a href="https://github.com/mvysny/vaadin14-boot-example-maven">Maven</a></span> <span class="meta">Java · 2019 · archived</span></li>
+        <li><a href="https://github.com/mvysny/vaadin-kotlin-pwa">vaadin-kotlin-pwa</a> <span class="what">a task-list progressive web app</span> <span class="meta">Kotlin · 2018</span></li>
+        <li><a href="https://github.com/mvysny/beverage-buddy-vok">beverage-buddy-vok</a> <span class="what">the Beverage Buddy demo on Vaadin-on-Kotlin; also on <a href="https://github.com/mvysny/beverage-buddy-jooq">jOOQ</a> and <a href="https://github.com/mvysny/beverage-buddy-ktorm">Ktorm</a></span> <span class="meta">Kotlin · 2018</span></li>
+        <li><a href="https://github.com/mvysny/bookstore-vok">bookstore-vok</a> <span class="what">the Vaadin Bookstore example, ported to Vaadin-on-Kotlin</span> <span class="meta">Kotlin · 2018</span></li>
+        <li><a href="https://github.com/mvysny/vok-security-demo">vok-security-demo</a> <span class="what">authentication and authorization with Vaadin-on-Kotlin; also for <a href="https://github.com/mvysny/vok-security-demo-v8">Vaadin 8</a></span> <span class="meta">Kotlin · 2018</span></li>
+        <li><a href="https://github.com/mvysny/jdbi-orm-vaadin-crud-demo">jdbi-orm-vaadin-crud-demo</a> <span class="what">a CRUD app on jdbi-orm</span> <span class="meta">Java · 2019</span></li>
+        <li><a href="https://github.com/mvysny/vaadin-coroutines-demo">vaadin-coroutines-demo</a> <span class="what">Kotlin coroutines in a Vaadin app</span> <span class="meta">Kotlin · 2017</span></li>
+        <li><a href="https://github.com/mvysny/vaadin-loom">vaadin-loom</a> <span class="what">toying with Project Loom and Vaadin</span> <span class="meta">Java · 2023</span></li>
+        <li><a href="https://github.com/mvysny/vaadin-tab-scope">vaadin-tab-scope</a> <span class="what">a browser-tab scope on Vaadin 24 and a plain servlet</span> <span class="meta">Java · 2025</span></li>
+        <li><a href="https://github.com/mvysny/vaadin-quarkus">vaadin-quarkus</a> <span class="what">Vaadin 14 on Quarkus; also as a <a href="https://github.com/mvysny/vaadin-quarkus-skeleton-starter">skeleton starter</a></span> <span class="meta">Java · 2020</span></li>
+        <li><a href="https://github.com/mvysny/vaadin-spring-security-rest">vaadin-spring-security-rest</a> <span class="what">Spring Security authenticating Vaadin users over a REST endpoint</span> <span class="meta">Java · 2024</span></li>
+        <li><a href="https://github.com/mvysny/vaadin8-sampler">vaadin8-sampler</a> <span class="what">every Vaadin 8 and 7 component, demoed</span> <span class="meta">Java · 2024</span></li>
+        <li><a href="https://gitlab.com/mvysny/vaadin14-mpr-gradle-demo">vaadin14-mpr-gradle-demo</a> <span class="what">Vaadin 14 MPR on Gradle with Vaadin 8; also with <a href="https://gitlab.com/mvysny/vaadin7-14-mpr-gradle-demo">Vaadin 7</a></span> <span class="meta">Java · 2019</span></li>
+        <li><a href="https://github.com/mvysny/embed-vaadin-components-demo">embed-vaadin-components-demo</a> <span class="what">Vaadin Java components embedded in static HTML pages</span> <span class="meta">Java · 2019 · archived</span></li>
+        <li><a href="https://github.com/mvysny/skeleton-starter-kt">skeleton-starter-kt</a> <span class="what">the Vaadin skeleton starter with Karibu-Testing, in pure Java</span> <span class="meta">Java · 2021</span></li>
+        <li><a href="https://github.com/mvysny/component-starter-flow">component-starter-flow</a> <span class="what">a Vaadin 23 component starter; also for <a href="https://github.com/mvysny/component-starter-gradle">Gradle</a></span> <span class="meta">Java · 2022</span></li>
+        <li><a href="https://github.com/mvysny/my-hilla-app">my-hilla-app</a> <span class="what">a Vaadin Hilla example app</span> <span class="meta">TypeScript · 2023</span></li>
+      </ul>
+    </details></li>
+    <li class="group"><details open>
+      <summary>posts/</summary>
+      <ul class="tree posts">
+        <li><a href="https://mvysny.github.io/tutorial-writing-vaadin-apps-in-kotlin-1/">Tutorial: Writing Vaadin Apps in Kotlin</a> <span class="meta">2017</span></li>
+        <li><a href="https://mvysny.github.io/browserless-web-testing/">Browserless Web Testing</a> <span class="meta">2017</span></li>
+        <li><a href="https://mvysny.github.io/are-threads-obsolete-with-vaadin-apps/">Are Threads Obsolete With Vaadin Apps?</a> <span class="meta">2017</span></li>
+        <li><a href="https://mvysny.github.io/Vaadin-the-missing-guide/">Vaadin 14: The Missing Guide</a> <span class="meta">2020</span></li>
+        <li><a href="https://mvysny.github.io/vaadin-server-best-practices/">Vaadin Server-Side Best Practices</a> <span class="meta">2022</span></li>
+        <li><a href="https://mvysny.github.io/my-favorite-vaadin-architecture/">My Favorite Vaadin Architecture</a> <span class="meta">2022</span></li>
+        <li><a href="https://mvysny.github.io/vaadin-boot/">Vaadin Boot</a> <span class="meta">2022</span></li>
+        <li><a href="https://mvysny.github.io/event-loop-session-lock-in-vaadin/">Event Loop (Session Lock) in Vaadin</a> <span class="meta">2023</span></li>
+        <li><a href="https://mvysny.github.io/vaadin-blocking-dialogs/">Vaadin and the Problem of Blocking Dialogs</a> <span class="meta">2023</span></li>
+        <li><a class="more" href="https://mvysny.github.io/">and about 80 more on the blog</a></li>
+      </ul>
+    </details></li>
+  </ul>
+</details>
+
+<!-- ============================================================ AI -->
+<details class="area" id="ai">
+  <summary><span class="area-name">ai/</span><span class="gist">local, private assistants, in Ruby</span></summary>
+  <ul class="tree">
+    <li class="group"><details open>
+      <summary>pikuri/</summary>
+      <ul class="tree">
+        <li><a href="https://github.com/mvysny/pikuri">pikuri</a> <span class="what">a small AI assistant you run on your own machine: a family of gems, local llama.cpp by default, nothing leaves unless you opt in</span> <span class="meta">Ruby · 2026</span></li>
+        <li><a href="https://github.com/mvysny/pikuri-tui">pikuri-tui</a> <span class="what">terminal front-ends: a chat, a coding agent and a desktop assistant</span> <span class="meta">Ruby · 2026</span></li>
+        <li><a href="https://github.com/mvysny/pikuri-webui">pikuri-webui</a> <span class="what">the web front-end: a server-driven chat page</span> <span class="meta">Ruby · 2026</span></li>
+        <li><a href="https://github.com/mvysny/pikuri-workshop">pikuri-workshop</a> <span class="what">the power tools: shell, coding agent, LSP, MCP, skills, memory, each in a cage</span> <span class="meta">Ruby · 2026</span></li>
+      </ul>
+    </details></li>
+    <li class="group"><details open>
+      <summary>apps/</summary>
+      <ul class="tree">
+        <li><a href="https://puri-ai.de/">Puri</a> <span class="what">a privacy-first, Siri-style desktop assistant for Linux and GNOME; <a href="https://github.com/mvysny/puri">source</a></span> <span class="meta">Ruby · 2026</span></li>
+      </ul>
+    </details></li>
+    <li class="group"><details open>
+      <summary>libraries/</summary>
+      <ul class="tree">
+        <li><a href="https://github.com/mvysny/streaming-markdown-parser">streaming-markdown-parser</a> <span class="what">parses an LLM's reply delta by delta into finished Markdown blocks</span> <span class="meta">Ruby · 2026</span></li>
+        <li><a href="https://github.com/mvysny/tinymcpserver">tinymcpserver</a> <span class="what">a minimal, embeddable MCP server in pure Java</span> <span class="meta">Java · 2026</span></li>
+        <li><a href="https://codeberg.org/mvysny/agentic-loop-demo">agentic-loop-demo</a> <span class="what">the agentic loop, thought → tool call → observation, in a few hundred lines</span> <span class="meta">Ruby · 2026</span></li>
+        <li><a href="https://codeberg.org/mvysny/local-rag">local-rag</a> <span class="what">a simple local RAG</span> <span class="meta">Ruby · 2026</span></li>
+      </ul>
+    </details></li>
+    <li class="group"><details open>
+      <summary>posts/</summary>
+      <ul class="tree posts">
+        <li><a href="https://mvysny.github.io/local-rag-llamacpp-nvidia-llamaindex/">Local RAG with llama.cpp on Nvidia and LlamaIndex</a> <span class="meta">2026</span></li>
+        <li><a href="https://mvysny.github.io/llama-server-endpoints/">A Tour of llama.cpp's llama-server HTTP Endpoints</a> <span class="meta">2026</span></li>
+        <li><a href="https://mvysny.github.io/smolagents-local-llamacpp/">Local AI Agents with smolagents and llama.cpp</a> <span class="meta">2026</span></li>
+        <li><a href="https://mvysny.github.io/llm-trifecta/">The LLM Trifecta, and Why It Isn't the Whole Answer</a> <span class="meta">2026</span></li>
+        <li><a href="https://mvysny.github.io/gmail-mcp-trifecta/">So You Hooked ChatGPT Up to Your Gmail</a> <span class="meta">2026</span></li>
+        <li><a href="https://mvysny.github.io/thunderbird-trifecta/">I Press Send, So It's Safe — Right?</a> <span class="meta">2026</span></li>
+        <li><a href="https://mvysny.github.io/frameworks-fit-for-ai/">Frameworks and Languages Fit for AI</a> <span class="meta">2026</span></li>
+        <li><a href="https://mvysny.github.io/puri-assistant/">Puri: a Privacy-First AI Assistant for the Linux Desktop</a> <span class="meta">2026</span></li>
+      </ul>
+    </details></li>
+  </ul>
+</details>
+
+<!-- ============================================================ TUI -->
+<details class="area" id="tui">
+  <summary><span class="area-name">terminal-ui/</span><span class="gist">components, in a terminal</span></summary>
+  <ul class="tree">
+    <li><a href="https://github.com/mvysny/tuile">Tuile</a> <span class="what">a component-oriented terminal-UI framework for Ruby, built on the TTY toolkit</span> <span class="meta">Ruby · 2026</span></li>
+    <li><a href="https://github.com/mvysny/virtui">virtui</a> <span class="what">KVM/QEMU virtual machines in a terminal, with an automatic memory balloon</span> <span class="meta">Ruby · 2025</span></li>
+    <li><a href="https://github.com/mvysny/pikuri-tui">pikuri-tui</a> <span class="what">the <a href="#ai">pikuri</a> AI assistant, in a terminal</span> <span class="meta">Ruby · 2026</span></li>
+  </ul>
+</details>
+
+<!-- ============================================================ Android -->
+<details class="area" id="android">
+  <summary><span class="area-name">android/</span><span class="gist">two apps with their own sites, and the libraries under them</span></summary>
+  <ul class="tree">
+    <li class="group"><details open>
+      <summary>apps/</summary>
+      <ul class="tree">
+        <li><a href="https://aedict.eu/">Aedict</a> <span class="what">a Japanese dictionary in English and ten more languages: kanji search, sentence analysis, quizzes, SRS; with companion apps for OCR, kanji drawing and a reader popup</span></li>
+        <li><a href="https://www.android-photo-frame.eu/">PhotoCloud</a> <span class="what">turns an old tablet into a digital photo frame, with Nextcloud, ownCloud and WebDAV; on <a href="https://play.google.com/store/apps/details?id=sk.baka.photoframe">Google Play</a> and the <a href="https://www.amazon.com/gp/product/B0HPVCRFGQ">Amazon Appstore</a></span></li>
+      </ul>
+    </details></li>
+    <li class="group"><details open>
+      <summary>libraries/</summary>
+      <ul class="tree">
+        <li><a href="https://gitlab.com/mvysny/konsume-xml">konsume-xml</a> <span class="what">a sane way of parsing XML: a pull parser with Kotlin helpers</span> <span class="meta">Kotlin · 2019</span></li>
+        <li><a href="https://gitlab.com/mvysny/slf4j-handroid">slf4j-handroid</a> <span class="what">Android logging done right</span> <span class="meta">Java · 2015</span></li>
+        <li><a href="https://github.com/mvysny/ankox">ankox</a> <span class="what">Anko's Kotlin DSL ported to AndroidX, no Jetifier needed</span> <span class="meta">Kotlin · 2026</span></li>
+        <li><a href="https://github.com/mvysny/umn">umn</a> <span class="what">a fast NoSQL Android database that synchronizes with various backends</span> <span class="meta">Kotlin · 2018</span></li>
+        <li><a href="https://github.com/mvysny/dirutils">dirutils</a> <span class="what">Android file and directory utilities which do not suck</span> <span class="meta">Kotlin · 2015</span></li>
+        <li><a href="https://gitlab.com/mvysny/jputils">jputils</a> <span class="what">utility functions for the Japanese language</span> <span class="meta">Kotlin · 2021</span></li>
+        <li><a href="https://github.com/mvysny/aedict">aedict</a> <span class="what">the original Aedict 2 sources</span> <span class="meta">Java · 2015</span></li>
+      </ul>
+    </details></li>
+    <li class="group"><details open>
+      <summary>posts/</summary>
+      <ul class="tree posts">
+        <li><a href="https://mvysny.github.io/you-cant-make-living-selling-android-apps/">You Can't Make a Living Selling Android Apps</a> <span class="meta">2018</span></li>
+        <li><a href="https://mvysny.github.io/Android-SDK-Why-literally-any-other-platform-is-better/">Android SDK: Why Literally Any Other Platform Is Better</a> <span class="meta">2018</span></li>
+      </ul>
+    </details></li>
+  </ul>
+</details>
+
+<!-- ============================================================ Other libraries -->
+<details class="area" id="libraries">
+  <summary><span class="area-name">libraries/</span><span class="gist">the rest of the JVM and Ruby code</span></summary>
+  <ul class="tree">
+    <li class="group"><details open>
+      <summary>jvm/</summary>
+      <ul class="tree">
+        <li><a href="https://github.com/mvysny/dynatest">dynatest</a> <span class="what">a simple and powerful testing framework for Kotlin, without annotations</span> <span class="meta">Kotlin · 2018 · archived</span></li>
+        <li><a href="https://github.com/mvysny/gphoto2-java">gphoto2-java</a> <span class="what">Java bindings for libgphoto2: control a camera from Java</span> <span class="meta">Java · 2015</span></li>
+        <li><a href="https://github.com/mvysny/kotlin-unsigned-jvm">kotlin-unsigned-jvm</a> <span class="what">utilities for unsigned values in Kotlin on the JVM</span> <span class="meta">Kotlin · 2023</span></li>
+        <li><a href="https://github.com/mvysny/suckless-ascii-profiler">suckless-ascii-profiler</a> <span class="what">an embedded profiler you start and stop at will; it prints to the console</span> <span class="meta">Kotlin · 2017</span></li>
+        <li><a href="https://github.com/mvysny/webmon">webmon</a> <span class="what">a tiny embeddable JVM monitoring tool</span> <span class="meta">Java · 2015</span></li>
+        <li><a href="https://gitlab.com/mvysny/apache-uribuilder">apache-uribuilder</a> <span class="what">just the <code>URIBuilder</code> of Apache HttpComponents: 33 kB instead of 850 kB</span> <span class="meta">Java · 2023</span></li>
+        <li><a href="https://gitlab.com/mvysny/owm-city-finder">owm-city-finder</a> <span class="what">finds an OpenWeatherMap city ID and GPS position by name</span> <span class="meta">Kotlin · 2019</span></li>
+        <li><a href="https://github.com/mvysny/icloud-photo-public-share">icloud-photo-public-share</a> <span class="what">a client for public iCloud photo shares</span> <span class="meta">Kotlin · 2026</span></li>
+      </ul>
+    </details></li>
+    <li class="group"><details open>
+      <summary>ruby/</summary>
+      <ul class="tree">
+        <li><a href="https://github.com/mvysny/typemap">typemap</a> <span class="what">maps a Hash onto a Ruby class you already wrote, and back, checking every value</span> <span class="meta">Ruby · 2026</span></li>
+        <li><a href="https://github.com/mvysny/ruby-voikko">ruby-voikko</a> <span class="what">bindings for libvoikko, the Finnish morphological analyser</span> <span class="meta">Ruby · 2026</span></li>
+      </ul>
+    </details></li>
+    <li class="group"><details open>
+      <summary>posts/</summary>
+      <ul class="tree posts">
+        <li><a href="https://mvysny.github.io/My-favourite-general-programming-language/">My Personal Favourite General Programming Language</a> <span class="meta">2023</span></li>
+        <li><a href="https://mvysny.github.io/ruby/">Ruby: Getting Started</a> <span class="meta">2025</span></li>
+        <li><a href="https://mvysny.github.io/java-kotlin-lsp-status/">The State of Java and Kotlin Language Servers</a> <span class="meta">2026</span></li>
+        <li><a href="https://mvysny.github.io/dhh-railsconf-2026/">DHH's RailsConf 2026 Bombshell Afterthoughts</a> <span class="meta">2026</span></li>
+      </ul>
+    </details></li>
+  </ul>
+</details>
+
+<!-- ============================================================ Linux -->
+<details class="area" id="linux">
+  <summary><span class="area-name">linux/</span><span class="gist">the desktop, the boot chain, and hosting at home</span></summary>
+  <ul class="tree">
+    <li class="group"><details open>
+      <summary>tools/</summary>
+      <ul class="tree">
+        <li><a href="https://github.com/mvysny/ubuntu-systemd-boot-mok-shim">ubuntu-systemd-boot-mok-shim</a> <span class="what">replaces GRUB with systemd-boot on Ubuntu, and keeps it that way</span> <span class="meta">Shell · 2026</span></li>
+        <li><a href="https://github.com/mvysny/lazyvim-ubuntu">lazyvim-ubuntu</a> <span class="what">sets up LazyVim on Ubuntu, ready for Ruby</span> <span class="meta">Shell · 2025</span></li>
+      </ul>
+    </details></li>
+    <li class="group"><details open>
+      <summary>self-hosting/</summary>
+      <ul class="tree">
+        <li><a href="https://github.com/mvysny/shepherd">Shepherd</a> <span class="what">a homebrew Heroku: builds git repos and deploys them to Kubernetes; with a <a href="https://github.com/mvysny/shepherd-java-client">Java client</a></span> <span class="meta">Shell · 2023</span></li>
+        <li><a href="https://github.com/mvysny/shepherd-traefik">shepherd-traefik</a> <span class="what">the same on a single box with Traefik</span> <span class="meta">Shell · 2024</span></li>
+        <li><a href="https://github.com/mvysny/shepherd2-dokploy">shepherd2-dokploy</a> <span class="what">the successor, built on Dokploy; in design</span> <span class="meta">2026</span></li>
+      </ul>
+    </details></li>
+    <li class="group"><details open>
+      <summary>posts/</summary>
+      <ul class="tree posts">
+        <li><a href="https://mvysny.github.io/how-to-choose-os-in-2025/">How to Choose an Operating System in 2025</a> <span class="meta">2025</span></li>
+        <li><a href="https://mvysny.github.io/back-to-linux/">Back to Linux from MacOS</a> <span class="meta">2025</span></li>
+        <li><a href="https://mvysny.github.io/ubuntu-secure-boot/">Ubuntu Secure Boot</a> <span class="meta">2025</span></li>
+        <li><a href="https://mvysny.github.io/framework13/">Framework 13 Review</a> <span class="meta">2026</span></li>
+        <li><a href="https://mvysny.github.io/docker-rootless/">The docker Group Is Root: Run Docker Rootless Instead</a> <span class="meta">2026</span></li>
+        <li><a href="https://mvysny.github.io/podman/">Podman: Rootless Containers, Out of the Box</a> <span class="meta">2026</span></li>
+        <li><a class="more" href="https://mvysny.github.io/">and about 40 more on the blog</a></li>
+      </ul>
+    </details></li>
+  </ul>
+</details>
+
+<!-- ============================================================ Essays -->
+<details class="area" id="essays">
+  <summary><span class="area-name">essays/</span><span class="gist">on simplicity, components, and how software rots</span></summary>
+  <ul class="tree">
+    <li class="group"><details open>
+      <summary>design/</summary>
+      <ul class="tree posts">
+        <li><a href="https://mvysny.github.io/component-oriented-programming/">Component-Oriented Programming</a> <span class="meta">2021</span></li>
+        <li><a href="https://mvysny.github.io/composition-over-inheritance/">Composition Over Inheritance</a> <span class="meta">2026</span></li>
+        <li><a href="https://mvysny.github.io/mvc-mvp-mvvm-no-thanks/">MVC/MVP/MVVM? No Thanks.</a> <span class="meta">2021</span></li>
+        <li><a href="https://mvysny.github.io/on-simplicity/">On Simplicity</a> <span class="meta">2021</span></li>
+        <li><a href="https://mvysny.github.io/on-complexity/">On Complexity</a> <span class="meta">2021</span></li>
+        <li><a href="https://mvysny.github.io/no-magic/">No Magic!</a> <span class="meta">2020</span></li>
+        <li><a href="https://mvysny.github.io/frameworkless-diy/">Frameworkless/DIY</a> <span class="meta">2023</span></li>
+        <li><a href="https://mvysny.github.io/solid-not-fan/">SOLID: Not a Fan</a> <span class="meta">2024</span></li>
+        <li><a href="https://mvysny.github.io/dry-rot/">DRY Rot</a> <span class="meta">2026</span></li>
+        <li><a href="https://mvysny.github.io/fallacy-of-future-proof/">Fallacy of Future-Proof</a> <span class="meta">2017</span></li>
+        <li><a href="https://mvysny.github.io/code-locality-and-ability-to-navigate/">Code Locality and the Ability to Navigate</a> <span class="meta">2017</span></li>
+        <li><a href="https://mvysny.github.io/post-annotation-programming/">Post-Annotation Programming</a> <span class="meta">2019</span></li>
+        <li><a href="https://mvysny.github.io/java-antipatterns/">Java Anti-Patterns</a> <span class="meta">2021</span></li>
+      </ul>
+    </details></li>
+    <li class="group"><details open>
+      <summary>people/</summary>
+      <ul class="tree posts">
+        <li><a href="https://mvysny.github.io/on-effective-teams/">On Effective Teams</a> <span class="meta">2021</span></li>
+        <li><a href="https://mvysny.github.io/eat-your-own-dogfood/">Eat Your Own Dogfood</a> <span class="meta">2021</span></li>
+        <li><a href="https://mvysny.github.io/on-productivity/">On Productivity</a> <span class="meta">2023</span></li>
+        <li><a href="https://mvysny.github.io/bringer-of-gifts/">Open Source Project: The Bringer of Gifts</a> <span class="meta">2025</span></li>
+      </ul>
+    </details></li>
+  </ul>
+</details>
+
+<!-- ============================================================ Odds and ends -->
+<details class="area" id="odds-and-ends">
+  <summary><span class="area-name">odds-and-ends/</span><span class="gist">games, solar panels, Raspberry Pis</span></summary>
+  <ul class="tree">
+    <li class="group"><details open>
+      <summary>games/</summary>
+      <ul class="tree">
+        <li><a href="https://github.com/mvysny/easycraft">easycraft</a> <span class="what">a block-building browser game for young kids: no install, no monsters</span> <span class="meta">JavaScript · 2026</span></li>
+        <li><a href="https://github.com/mvysny/threejs-3dmaze">threejs-3dmaze</a> <span class="what">a first-person 3D dungeon crawler</span> <span class="meta">JavaScript · 2026</span></li>
+      </ul>
+    </details></li>
+    <li class="group"><details open>
+      <summary>hardware/</summary>
+      <ul class="tree">
+        <li><a href="https://github.com/mvysny/renogy-klient">renogy-klient</a> <span class="what">reads a Renogy Rover solar charge controller over RS232, on a Raspberry Pi; earlier in <a href="https://github.com/mvysny/solar-controller-client">Kotlin/Native</a> and <a href="https://github.com/mvysny/renogy-client">Dart</a></span> <span class="meta">Kotlin · 2023</span></li>
+        <li><a href="https://github.com/mvysny/ktgpio-example-app">ktgpio-example-app</a> <span class="what">turns Raspberry Pi GPIO pins on and off from Kotlin/Native</span> <span class="meta">Kotlin · 2021</span></li>
+      </ul>
+    </details></li>
+    <li class="group"><details open>
+      <summary>misc/</summary>
+      <ul class="tree">
+        <li><a href="https://mvysny.github.io/ev-fi/">ev-fi</a> <span class="what">electric vehicles in Finland</span> <span class="meta">2019</span></li>
+        <li><a href="https://github.com/mvysny/kotlin-js-experiment">kotlin-js-experiment</a> <span class="what">Kotlin/JS with Gradle, coroutines and kotlinx.serialization</span> <span class="meta">Kotlin · 2021</span></li>
+        <li><a href="https://github.com/mvysny/swift-experiments">swift-experiments</a> <span class="what">experiments with Swift</span> <span class="meta">Swift · 2025</span></li>
+        <li><a href="https://github.com/mvysny/koans-ruby">koans-ruby</a> <span class="what">the Kotlin Koans, in Ruby</span> <span class="meta">Ruby · 2025</span></li>
+      </ul>
+    </details></li>
+  </ul>
+</details>
+</main>
+
+<footer>
+  <p>Years are when a project's repository was created; some projects are older.</p>
+  <p>Hand-written HTML, no build step. <a href="https://github.com/mvysny/vysny.me">Source</a>.</p>
+</footer>
+
+<script>
+// Progressive enhancement only: the page works without it.
+const areas = [...document.querySelectorAll("details.area")];
+const all = [...document.querySelectorAll("details")];
+
+// Entry counts on each area.
+for (const area of areas) {
+  const n = area.querySelectorAll("li:not(.group)").length;
+  const count = document.createElement("span");
+  count.className = "count";
+  count.textContent = n;
+  area.querySelector("summary").append(count);
+}
+
+// vysny.me/#vaadin opens that area.
+function openFromHash() {
+  const target = location.hash && document.getElementById(location.hash.slice(1));
+  if (target instanceof HTMLDetailsElement) target.open = true;
+}
+openFromHash();
+addEventListener("hashchange", openFromHash);
+
+// Expand all / collapse all, so that Ctrl+F finds everything in every browser.
+const toggle = document.getElementById("toggle-all");
+toggle.hidden = false;
+function syncToggle() {
+  toggle.textContent = areas.every(a => a.open) ? "collapse all" : "expand all";
+}
+for (const area of areas) area.addEventListener("toggle", syncToggle);
+toggle.addEventListener("click", () => {
+  const open = !areas.every(a => a.open);
+  for (const d of all) d.open = open || !d.classList.contains("area");
+});
+syncToggle();
+
+// Print everything.
+addEventListener("beforeprint", () => { for (const d of all) d.open = true; });
+</script>
+</body>
+</html>
