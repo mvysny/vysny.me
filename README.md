@@ -39,7 +39,7 @@ page will show a selection of these, not all of them.
 | GitHub, 128 public repos, member since 2010 | <https://github.com/mvysny> |
 | GitLab | <https://gitlab.com/mvysny> |
 | Codeberg | <https://codeberg.org/mvysny> |
-| X / Twitter | [@MartinVysny](https://twitter.com/MartinVysny) |
+| X | [@MartinVysny](https://x.com/MartinVysny) |
 | Avatar | <https://avatars.githubusercontent.com/u/254091> |
 | GitHub orgs | `vaadin`, `parttio` (Team Parttio), `vaadin-component-factory` |
 
