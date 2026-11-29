@@ -160,7 +160,6 @@ Both apps have their own sites and paying users.
 - [easycraft](https://github.com/mvysny/easycraft): a block-building browser game for young kids
   (three.js, no install, no monsters)
 - [threejs-3dmaze](https://github.com/mvysny/threejs-3dmaze): first-person 3D dungeon crawler
-- [ev-fi](https://github.com/mvysny/ev-fi): electric vehicles in Finland
 
 ### Open questions for the owner
 
