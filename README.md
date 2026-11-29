@@ -62,7 +62,7 @@ The biggest body of work: 87 blog posts, most of the starred repos.
     [karibu-migration](https://github.com/mvysny/karibu-migration) (Vaadin 8 → 14+)
   - Data access: [jdbi-orm](https://gitlab.com/mvysny/jdbi-orm),
     [jdbi-orm-vaadin](https://gitlab.com/mvysny/jdbi-orm-vaadin),
-    [ktorm-vaadin](https://github.com/mvysny/ktorm-vaadin), vok-orm (archived)
+    [ktorm-vaadin](https://github.com/mvysny/ktorm-vaadin)
 - **AI tooling for Vaadin**
   - [unified-test-mcp](https://github.com/mvysny/unified-test-mcp): an MCP server that lets an
     AI agent test a running Vaadin app in terms of components, not DOM nodes
@@ -71,7 +71,7 @@ The biggest body of work: 87 blog posts, most of the starred repos.
 - **Example apps and starters**: vaadin-boot-example-{maven,gradle,maven-tomcat},
   [karibu-helloworld-application](https://github.com/mvysny/karibu-helloworld-application)
   (25★), [vaadin-kotlin-pwa](https://github.com/mvysny/vaadin-kotlin-pwa) (28★),
-  beverage-buddy-{jooq,ktorm,vok}, vaadin-coroutines-demo, vaadin-loom, vaadin-tab-scope,
+  beverage-buddy-{jooq,ktorm}, vaadin-coroutines-demo, vaadin-loom, vaadin-tab-scope,
   vaadin-quarkus, playwright-perftest-vaadin
 - **Hosting**: shepherd → shepherd-traefik → shepherd2-dokploy, a homebrew Heroku that builds
   git repos into containers
@@ -130,8 +130,6 @@ Both apps have their own sites and paying users.
 
 ### Other JVM / Kotlin
 
-- [dynatest](https://github.com/mvysny/dynatest) (22★, archived): testing framework without
-  annotations
 - [gphoto2-java](https://github.com/mvysny/gphoto2-java) (26★),
   [kotlin-unsigned-jvm](https://github.com/mvysny/kotlin-unsigned-jvm),
   [suckless-ascii-profiler](https://github.com/mvysny/suckless-ascii-profiler),

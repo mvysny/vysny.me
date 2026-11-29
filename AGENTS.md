@@ -34,7 +34,7 @@ Every fact lives in exactly one of these; the others link to it.
 
 - **Hand-written HTML and CSS, no build step, no framework, no dependencies.**
 - **Areas are directories, groups subdirectories:** lowercase monospace names with a trailing slash; areas start closed, groups start open.
-- **An entry is `<a>name</a> <span class="what">lowercase phrase</span> <span class="meta">Language · year</span>`**; the year is when the repository was created, `· archived` is appended for archived repos, and variants (Maven/Gradle, Vaadin 8) are links inside `.what`, not entries of their own.
+- **An entry is `<a>name</a> <span class="what">lowercase phrase</span> <span class="meta">Language · year</span>`**; the year is when the repository was created, archived repos are left out (a variant link too), and variants (Maven/Gradle, Vaadin 8) are links inside `.what`, not entries of their own.
 - **Post groups are `<ul class="tree posts">`**, a post's link being `https://mvysny.github.io/<filename without the date>/`; check it answers 200 before adding.
 - **Colours only through the custom properties in `:root`**, each one defined for light and dark.
 
